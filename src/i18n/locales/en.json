@@ -1,0 +1,162 @@
+{
+  "nav": {
+    "home": "Home",
+    "features": "Features",
+    "pricing": "Pricing",
+    "about": "About",
+    "contact": "Contact",
+    "getStarted": "Get Started",
+    "login": "Login"
+  },
+  "hero": {
+    "title": "AI-Powered Radio Station",
+    "titleHighlight": "Management Platform",
+    "subtitle": "Automate your radio station with intelligent AI chatbots, smart scheduling, and real-time analytics. The future of broadcasting is here.",
+    "ctaStart": "Start Free Trial",
+    "ctaDemo": "Watch Demo",
+    "stats": {
+      "stations": "Active Stations",
+      "broadcasts": "Hours Broadcast",
+      "listeners": "Monthly Listeners",
+      "uptime": "Uptime"
+    }
+  },
+  "features": {
+    "title": "Powerful Features for Modern Radio",
+    "subtitle": "Everything you need to run a professional radio station, powered by cutting-edge AI technology.",
+    "aiChatbot": {
+      "title": "AI Chatbot Integration",
+      "description": "Engage listeners with intelligent conversational AI across WhatsApp, Telegram, and web platforms. Answer queries, take requests, and build community 24/7."
+    },
+    "scheduling": {
+      "title": "Smart Scheduling",
+      "description": "AI-optimized playlist and show scheduling that learns from listener preferences and engagement patterns to maximize audience retention."
+    },
+    "automation": {
+      "title": "Broadcast Automation",
+      "description": "End-to-end automation for seamless 24/7 broadcasting. From jingles to transitions, everything runs smoothly without manual intervention."
+    },
+    "analytics": {
+      "title": "Real-time Analytics",
+      "description": "Deep insights into listener engagement, peak times, popular content, and broadcast performance with actionable recommendations."
+    },
+    "library": {
+      "title": "Media Library",
+      "description": "Organize, tag, and manage your entire audio library with AI-powered categorization and smart search capabilities."
+    },
+    "integration": {
+      "title": "Seamless Integrations",
+      "description": "Connect with your existing tools - streaming platforms, social media, advertising networks, and more through our robust API."
+    }
+  },
+  "pricing": {
+    "title": "Simple, Transparent Pricing",
+    "subtitle": "Choose the plan that fits your station's needs. All plans include a 14-day free trial.",
+    "monthly": "Monthly",
+    "yearly": "Yearly",
+    "savePercent": "Save 20%",
+    "starter": {
+      "name": "Starter",
+      "price": "$49",
+      "period": "/month",
+      "description": "Perfect for small stations getting started",
+      "features": [
+        "1 Radio Station",
+        "Basic AI Chatbot",
+        "Smart Scheduling",
+        "5,000 Monthly Listeners",
+        "Email Support"
+      ],
+      "cta": "Start Free Trial"
+    },
+    "professional": {
+      "name": "Professional",
+      "price": "$149",
+      "period": "/month",
+      "description": "For growing stations that need more power",
+      "features": [
+        "3 Radio Stations",
+        "Advanced AI Chatbot",
+        "Full Automation Suite",
+        "50,000 Monthly Listeners",
+        "Real-time Analytics",
+        "Priority Support"
+      ],
+      "cta": "Start Free Trial",
+      "popular": "Most Popular"
+    },
+    "enterprise": {
+      "name": "Enterprise",
+      "price": "Custom",
+      "period": "",
+      "description": "For large networks with custom needs",
+      "features": [
+        "Unlimited Stations",
+        "Custom AI Training",
+        "White-label Solution",
+        "Unlimited Listeners",
+        "Advanced Analytics",
+        "Dedicated Account Manager",
+        "SLA Guarantee"
+      ],
+      "cta": "Contact Sales"
+    }
+  },
+  "about": {
+    "title": "About Olorin Radio",
+    "subtitle": "We're revolutionizing how radio stations operate with the power of AI.",
+    "mission": {
+      "title": "Our Mission",
+      "description": "To empower radio broadcasters with intelligent automation tools that save time, increase engagement, and deliver exceptional listener experiences."
+    },
+    "story": {
+      "title": "Our Story",
+      "description": "Founded by radio enthusiasts and AI experts, Olorin Radio was born from a simple observation: radio stations spend too much time on repetitive tasks. We set out to change that with intelligent automation."
+    },
+    "values": {
+      "title": "Our Values",
+      "innovation": "Innovation First",
+      "reliability": "Reliability Always",
+      "support": "Customer Success"
+    }
+  },
+  "contact": {
+    "title": "Get in Touch",
+    "subtitle": "Have questions? We'd love to hear from you. Send us a message and we'll respond as soon as possible.",
+    "form": {
+      "name": "Your Name",
+      "email": "Email Address",
+      "company": "Company/Station Name",
+      "message": "Your Message",
+      "submit": "Send Message",
+      "sending": "Sending...",
+      "success": "Message sent successfully!",
+      "error": "Failed to send message. Please try again."
+    },
+    "info": {
+      "email": "contact@radio.olorin.ai",
+      "phone": "+1 (201) 397-9142",
+      "address": "185 Madison Ave, Cresskill, NJ 07626"
+    }
+  },
+  "cta": {
+    "title": "Ready to Transform Your Radio Station?",
+    "subtitle": "Join hundreds of broadcasters who are already using Olorin Radio to automate their operations.",
+    "button": "Start Your Free Trial"
+  },
+  "footer": {
+    "description": "AI-powered radio station management platform for modern broadcasters.",
+    "product": "Product",
+    "company": "Company",
+    "legal": "Legal",
+    "features": "Features",
+    "pricing": "Pricing",
+    "integrations": "Integrations",
+    "about": "About",
+    "contact": "Contact",
+    "careers": "Careers",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "copyright": "© 2025 Olorin Radio. All rights reserved."
+  }
+}
