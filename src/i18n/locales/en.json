@@ -11,7 +11,7 @@
   "hero": {
     "title": "AI-Powered Radio Station",
     "titleHighlight": "Management Platform",
-    "subtitle": "Automate your radio station with intelligent AI chatbots, smart scheduling, and real-time analytics. The future of broadcasting is here.",
+    "subtitle": "Automate your radio station with intelligent AI agents, visual flow builders, campaign management, and full Hebrew RTL support. The future of broadcasting is here.",
     "ctaStart": "Start Free Trial",
     "ctaDemo": "Watch Demo",
     "stats": {
@@ -24,30 +24,76 @@
   "features": {
     "title": "Powerful Features for Modern Radio",
     "subtitle": "Everything you need to run a professional radio station, powered by cutting-edge AI technology.",
-    "aiChatbot": {
-      "title": "AI Chatbot Integration",
-      "description": "Engage listeners with intelligent conversational AI across WhatsApp, Telegram, and web platforms. Answer queries, take requests, and build community 24/7."
+    "actionsStudio": {
+      "title": "Actions Studio",
+      "description": "Visual drag-and-drop flow builder for broadcast automation. Create complex sequences or describe what you want in natural language and let AI build it for you."
+    },
+    "aiAgent": {
+      "title": "AI Agent Control",
+      "description": "Intelligent automation with two modes: full autonomy or prompt-based approval. Review pending actions, see AI reasoning, and maintain complete control."
+    },
+    "campaignManager": {
+      "title": "Campaign Manager",
+      "description": "Schedule commercials with visual heatmap grids, priority levels, and jingle configuration. Manage multiple campaigns with automatic conflict resolution."
+    },
+    "voiceStudio": {
+      "title": "Voice Studio",
+      "description": "Professional text-to-speech with voice presets, cloning capabilities, and ElevenLabs integration. Create announcements in Hebrew and English."
+    },
+    "contentLibrary": {
+      "title": "Content Library",
+      "description": "Manage songs, shows, commercials, jingles, newsflashes, and samples. AI-powered auto-categorization with bulk upload and smart search."
     },
     "scheduling": {
       "title": "Smart Scheduling",
-      "description": "AI-optimized playlist and show scheduling that learns from listener preferences and engagement patterns to maximize audience retention."
+      "description": "Weekly calendar view with recurring events, Google Calendar sync, and AI-optimized playlists that learn from listener engagement patterns."
+    },
+    "cloudSync": {
+      "title": "Google Drive Sync",
+      "description": "Automatic content synchronization with Google Drive. Organize by genre, import files seamlessly, and keep your library always up-to-date."
+    },
+    "emailIntegration": {
+      "title": "Gmail Integration",
+      "description": "Automatic attachment watcher imports MP3 files from emails. Content is auto-categorized and added to your pending queue for review."
+    },
+    "notifications": {
+      "title": "Multi-Channel Alerts",
+      "description": "Stay informed with push notifications, email alerts, and SMS messages via Twilio. Configure per-channel preferences and never miss critical events."
+    },
+    "dashboard": {
+      "title": "Widget Dashboard",
+      "description": "Resizable, customizable dashboard with Now Playing, Queue, Campaign Status, Agent Metrics, and Quick Stats widgets. Your station at a glance."
+    },
+    "bilingual": {
+      "title": "Hebrew RTL Support",
+      "description": "Full bilingual interface with native Hebrew and English. Automatic RTL layout switching, optimized fonts, and complete UI translation."
+    },
+    "adminPanel": {
+      "title": "Admin Dashboard",
+      "description": "User management with role-based access control. Assign Admin, Editor, or Viewer roles, manage permissions, and monitor system health."
+    },
+    "playback": {
+      "title": "Professional Playback",
+      "description": "VLC-powered audio engine with real-time controls, queue management, and seamless transitions. Support for MP3, WAV, FLAC, M4A, and more."
     },
     "automation": {
       "title": "Broadcast Automation",
-      "description": "End-to-end automation for seamless 24/7 broadcasting. From jingles to transitions, everything runs smoothly without manual intervention."
+      "description": "End-to-end automation for seamless 24/7 broadcasting. Dead air prevention, fallback content, and automatic error recovery."
     },
     "analytics": {
       "title": "Real-time Analytics",
-      "description": "Deep insights into listener engagement, peak times, popular content, and broadcast performance with actionable recommendations."
+      "description": "Deep insights into listener engagement, peak times, popular content, and broadcast performance with actionable AI recommendations."
     },
-    "library": {
-      "title": "Media Library",
-      "description": "Organize, tag, and manage your entire audio library with AI-powered categorization and smart search capabilities."
-    },
-    "integration": {
-      "title": "Seamless Integrations",
-      "description": "Connect with your existing tools - streaming platforms, social media, advertising networks, and more through our robust API."
+    "api": {
+      "title": "REST API",
+      "description": "Full-featured API for custom integrations. WebSocket support for real-time updates, comprehensive documentation, and extensible architecture."
     }
+  },
+  "featureCategories": {
+    "aiAutomation": "AI & Automation",
+    "contentManagement": "Content Management",
+    "integrations": "Integrations & Sync",
+    "operations": "Operations & Admin"
   },
   "pricing": {
     "title": "Simple, Transparent Pricing",
@@ -62,7 +108,8 @@
       "description": "Perfect for small stations getting started",
       "features": [
         "1 Radio Station",
-        "Basic AI Chatbot",
+        "Actions Studio (Manual Mode)",
+        "Basic Content Library",
         "Smart Scheduling",
         "5,000 Monthly Listeners",
         "Email Support"
@@ -76,10 +123,12 @@
       "description": "For growing stations that need more power",
       "features": [
         "3 Radio Stations",
-        "Advanced AI Chatbot",
-        "Full Automation Suite",
+        "Full AI Agent Control",
+        "Campaign Manager",
+        "Voice Studio with TTS",
+        "Google Drive & Gmail Sync",
+        "Multi-Channel Notifications",
         "50,000 Monthly Listeners",
-        "Real-time Analytics",
         "Priority Support"
       ],
       "cta": "Start Free Trial",
@@ -94,8 +143,9 @@
         "Unlimited Stations",
         "Custom AI Training",
         "White-label Solution",
+        "Voice Cloning",
+        "Advanced Admin Controls",
         "Unlimited Listeners",
-        "Advanced Analytics",
         "Dedicated Account Manager",
         "SLA Guarantee"
       ],

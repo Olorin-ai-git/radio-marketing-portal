@@ -1,19 +1,25 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
-import { Radio, Bot, Calendar, Zap, BarChart3, Music, Plug, Play, ArrowRight } from 'lucide-react';
+import {
+  Radio, Play, ArrowRight,
+  Workflow, Bot, Megaphone, Mic2,
+  FolderSync, Bell, LayoutDashboard, Languages
+} from 'lucide-react';
 
 const HomePage: React.FC = () => {
   const { t, i18n } = useTranslation();
   const isRTL = i18n.language === 'he';
 
   const features = [
-    { icon: Bot, key: 'aiChatbot' },
-    { icon: Calendar, key: 'scheduling' },
-    { icon: Zap, key: 'automation' },
-    { icon: BarChart3, key: 'analytics' },
-    { icon: Music, key: 'library' },
-    { icon: Plug, key: 'integration' },
+    { icon: Workflow, key: 'actionsStudio' },
+    { icon: Bot, key: 'aiAgent' },
+    { icon: Megaphone, key: 'campaignManager' },
+    { icon: Mic2, key: 'voiceStudio' },
+    { icon: FolderSync, key: 'cloudSync' },
+    { icon: Bell, key: 'notifications' },
+    { icon: LayoutDashboard, key: 'dashboard' },
+    { icon: Languages, key: 'bilingual' },
   ];
 
   const stats = [
@@ -81,7 +87,7 @@ const HomePage: React.FC = () => {
             <p className="text-dark-400 max-w-2xl mx-auto">{t('features.subtitle')}</p>
           </div>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
             {features.map((feature, index) => {
               const Icon = feature.icon;
               return (
@@ -103,6 +109,13 @@ const HomePage: React.FC = () => {
                 </div>
               );
             })}
+          </div>
+
+          <div className="text-center mt-12">
+            <Link to="/features" className="glass-button inline-flex items-center gap-2">
+              {t('nav.features')}
+              <ArrowRight className="w-4 h-4" />
+            </Link>
           </div>
         </div>
       </section>
